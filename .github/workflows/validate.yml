@@ -1,0 +1,25 @@
+name: Validate
+
+# Every change to the list goes through a pull request that must pass this check.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Validate sources.json
+        run: node scripts/validate.mjs
