@@ -6,6 +6,11 @@
       "url": "https://github.com/360performance",
       "description": "Apps and tools by 360Performance",
       "enabled": true
+    },
+    {
+      "url": "https://github.com/360Performance/dynatrace-community-marketplace",
+      "description": "The Dynatrace Community Marketplace itself, for updates of this app",
+      "enabled": true
     }
   ]
 }
