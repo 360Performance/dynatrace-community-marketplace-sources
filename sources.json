@@ -1,5 +1,11 @@
 {
   "$schema": "./sources.schema.json",
   "schemaVersion": 1,
-  "sources": []
+  "sources": [
+    {
+      "url": "https://github.com/360performance",
+      "description": "Apps and tools by 360Performance",
+      "enabled": true
+    }
+  ]
 }
